@@ -9,4 +9,5 @@ Our project is a straightforward web app which can be used to browse masterpiece
 * [Diagrams & Architecture](https://github.com/stefanihnatiw/WADProject/wiki/Architecture)
 * [Scholarly HTML](https://github.com/stefanihnatiw/WADProject/blob/main/scholarly%20html)
 * [OpenAPI Document](https://github.com/stefanihnatiw/WADProject/blob/main/diagrams/imor-openAPI.json) (WIP)  
-* [How to run](https://github.com/stefanihnatiw/WADProject/wiki/Usage)
+* [How to run](https://github.com/stefanihnatiw/WADProject/wiki/Usage)  
+* [Dataset info](https://github.com/stefanihnatiw/WADProject/wiki/Dataset)
