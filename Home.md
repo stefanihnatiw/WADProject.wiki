@@ -6,7 +6,7 @@ Our project is a straightforward web app which can be used to browse masterpiece
 
 ## Wiki links
 
-* [Diagrams & Architecture](https://github.com/stefanihnatiw/WADProject/wiki/Architecture)
+* [Diagrams & Architecture](https://github.com/stefanihnatiw/WADProject/wiki/Architecture) (WIP)
 * [Scholarly HTML](https://github.com/stefanihnatiw/WADProject/blob/main/scholarly%20html)
 * [OpenAPI Document](https://github.com/stefanihnatiw/WADProject/blob/main/diagrams/imor-openAPI.json) (WIP)  
 * [How to run](https://github.com/stefanihnatiw/WADProject/wiki/Usage)  
