@@ -22,3 +22,9 @@ If you click on an artist box, you are met with the details page, showing the ar
 As you browse the website, you can click on paintings you encounter anywhere and see a bigger resolution version of the painting, the artist that made it and, also, similar works with the one you are viewing currently.
 
 ![Paintings page](https://raw.githubusercontent.com/stefanihnatiw/WADProject/main/flask-python/static/misc/painting-page.png) 
+
+***
+### Graphs visualization page
+If interested, you can view detailed graphs about the artists in the dataset. There are 2 sections, age related and non-age related,
+
+![Graphs page]()
