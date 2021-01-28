@@ -7,7 +7,7 @@ Our project is a straightforward web app which can be used to browse masterpiece
 ## Wiki links
 
 * [Diagrams & Architecture](https://github.com/stefanihnatiw/WADProject/wiki/Architecture) (WIP)
-* [Functionalities & Detailing](https://github.com/stefanihnatiw/WADProject/wiki/)
+* [Functionalities & Detailing](https://github.com/stefanihnatiw/WADProject/wiki/Functionalities)
 * [How to run](https://github.com/stefanihnatiw/WADProject/wiki/Usage)  
 * [Dataset info](https://github.com/stefanihnatiw/WADProject/wiki/Dataset)
 * [Scholarly HTML](https://github.com/stefanihnatiw/WADProject/blob/main/scholarly%20html)
