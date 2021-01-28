@@ -27,4 +27,6 @@ As you browse the website, you can click on paintings you encounter anywhere and
 ### Graphs visualization page
 If interested, you can view detailed graphs about the artists in the dataset. There are 2 sections, age related and non-age related,
 
-![Graphs page]()
+![Age graphs page](https://raw.githubusercontent.com/stefanihnatiw/WADProject/main/flask-python/static/misc/age-graphs.png)
+
+![Non-age graphs page](https://raw.githubusercontent.com/stefanihnatiw/WADProject/main/flask-python/static/misc/non-age-graphs.png)
