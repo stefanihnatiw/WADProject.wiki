@@ -1,1 +1,24 @@
-When you first enter the webpage, a bit of loading is needed so that the server can prepare beforehand everything, just so no more waiting is needed while you browse the site.
+### Home page
+
+When you first enter the webpage, a bit of loading is needed so that the server can prepare beforehand everything, just so no more waiting is needed while you browse the site. The design for the site is simple, the side-menu is retractable and a grid of 4 rows and 5 columns of images can be browsed on screen.
+
+![Web Interface]()
+
+***
+### Artists page
+Here you can browse the 50 artists in the dataset and see brief information about them in the box.
+
+![Artists page]()
+
+***
+### Artists details page
+
+If you click on an artist box, you are met with the details page, showing the artist's photo (taken from Wikidata by SPARQL), a short biography to get an idea about the artist if interested, period of life and also a short list of works from that artist.
+
+![Artist details page]()
+
+***
+### Painting page
+As you browse the website, you can click on paintings you encounter anywhere and see a bigger resolution version of the painting, the artist that made it and, also, similar works with the one you are viewing currently.
+
+![Paintings page]() 
