@@ -1,0 +1,1 @@
+When you first enter the webpage, a bit of loading is needed so that the server can prepare beforehand everything, just so no more waiting is needed while you browse the site.
